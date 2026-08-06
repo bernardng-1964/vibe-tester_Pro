@@ -1,0 +1,6 @@
+{
+  "name": "TradeFlow",
+  "description": "Real-time quotes, deep interactive charts, and actionable insights for global financial markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
